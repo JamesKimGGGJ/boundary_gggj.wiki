@@ -1,1 +1,1 @@
-[Welcome to the boundary_gggj wiki!]
+# Welcome to the boundary_gggj wiki!
