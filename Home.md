@@ -1,1 +1,4 @@
-# Welcome to the boundary_gggj wiki!
+# boundary_gggj Structure wiki!
+
+## GameObjects
+* [GameManager][GameManager]
