@@ -1,7 +1,12 @@
 # boundary_gggj Structure wiki!
 
-## GameObjects
+## InGameScene
+### GameObjects
 * [GameManager]
 * [Object]
   * [Player]
   * [Hazard]
+
+## LobbyScene
+### GameObjects
+* [UIObject]
