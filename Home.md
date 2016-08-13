@@ -1,4 +1,7 @@
 # boundary_gggj Structure wiki!
 
 ## GameObjects
-* ![GameManager]
+* [GameManager]
+* [Object]
+  * [Player]
+  * [Hazard]
